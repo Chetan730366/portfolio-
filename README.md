@@ -6,7 +6,14 @@
 
 A personal frontend developer portfolio built with **React** and **Vite**. It presents an introduction, services, experience, selected work, a resume download and contact information.
 
-**Live portfolio:** https://my-portfolio-q3bi.vercel.app
+## Live demo
+
+- **Primary deployment:** https://my-portfolio-q3bi.vercel.app
+- **Alternate deployment:** https://portfolio-qq74.vercel.app
+
+Both URLs were checked and display the same portfolio.
+
+
 
 ## Overview
 
