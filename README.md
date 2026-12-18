@@ -1,5 +1,9 @@
 # Chetan Kumar — Personal Portfolio
 
+![Portfolio profile visual](https://raw.githubusercontent.com/Chetan730366/portfolio-/main/src/assets/portrait.png)
+
+> Visual asset used in the portfolio hero section. For a full website preview, visit the live portfolio below.
+
 A personal frontend developer portfolio built with **React** and **Vite**. It presents an introduction, services, experience, selected work, a resume download and contact information.
 
 **Live portfolio:** https://my-portfolio-q3bi.vercel.app
